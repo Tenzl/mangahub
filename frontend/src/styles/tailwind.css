@@ -1,0 +1,117 @@
+@import 'tailwindcss' source(none);
+@source '../**/*.{js,ts,jsx,tsx}';
+
+@import 'tw-animate-css';
+
+/* ============================================================
+   PlayStation Design System — CSS Custom Properties
+   All UI components reference these variables for consistency.
+   Update values here to globally update the design system.
+   ============================================================ */
+
+:root {
+  /* --- Brand & Accent --- */
+  --primary: #0070d1;
+  --primary-pressed: #0064b7;
+  --primary-active: #004d8d;
+  --on-primary: #ffffff;
+  --commerce: #d53b00;
+  --commerce-pressed: #aa2f00;
+  --on-commerce: #ffffff;
+
+  /* --- Surface --- */
+  --canvas-dark: #000000;
+  --surface-dark-elevated: #121314;
+  --surface-dark-card: #181818;
+  --canvas-light: #ffffff;
+  --surface-soft: #f3f3f3;
+  --surface-card: #f5f7fa;
+  --surface-filter: rgba(245, 247, 250, 0.3);
+  --hairline-light: #f3f3f3;
+  --hairline-dark: rgba(229, 229, 229, 0.2);
+
+  /* --- Text --- */
+  --ink: #000000;
+  --ink-deep: #121314;
+  --ink-elevated: #181818;
+  --body-light: rgba(0, 0, 0, 0.6);
+  --mute-light: #6b6b6b;
+  --ash-light: #cccccc;
+  --on-dark: #ffffff;
+  --body-dark: rgba(255, 255, 255, 0.7);
+  --on-dark-mute: #cccccc;
+  --mute-dark: rgba(229, 229, 229, 0.55);
+
+  /* --- Semantic --- */
+  --warning: #c81b3a;
+  --link-light: #0064b7;
+  --link-dark: #53b1ff;
+
+  /* --- PS Plus Gold --- */
+  --ps-plus-gold-start: #ffce21;
+  --ps-plus-gold-mid: #f5a623;
+  --ps-plus-gold-end: #ee8e00;
+
+  /* --- Spacing --- */
+  --spacing-xxs: 4px;
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 48px;
+  --spacing-section: 96px;
+
+  /* --- Border Radius --- */
+  --rounded-none: 0px;
+  --rounded-sm: 4px;
+  --rounded-md: 8px;
+  --rounded-lg: 16px;
+  --rounded-full: 9999px;
+
+  /* --- Typography Families --- */
+  --font-display: 'Clash Display', 'PP Editorial New', serif;
+  --font-body: 'Geist', 'Plus Jakarta Sans', sans-serif;
+
+  /* --- Elevation --- */
+  --shadow-active: 0 4px 12px rgba(0, 0, 0, 0.16);
+}
+
+/* Global reset for manga hub aesthetic */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--canvas-dark);
+  color: var(--on-dark);
+  font-family: var(--font-body);
+}
+
+/* Hide scrollbar utility */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Premium banner gold bar shimmer */
+@keyframes shimmer {
+  0%   { opacity: 1; }
+  50%  { opacity: 0.6; }
+  100% { opacity: 1; }
+}
+
+/* Skeleton pulse */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.45; }
+}
+
+/* Spinner */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}

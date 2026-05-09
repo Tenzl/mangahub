@@ -1,0 +1,44 @@
+# Node
+node_modules/
+.pnp/
+.pnp.js
+
+# Vite
+frontend/dist/
+frontend/.vite/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Go
+backend/bin/
+backend/**/bin/
+backend/**/*.exe
+backend/**/*.dll
+backend/**/*.so
+backend/**/*.dylib
+backend/**/*.test
+backend/**/*.out
+
+# Go build cache
+**/tmp/
+
+# Coverage
+coverage/
+*.lcov
+
+# Env
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
